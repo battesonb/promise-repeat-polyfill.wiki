@@ -1,1 +1,2 @@
-Welcome to the promise-repeat-polyfill wiki!
+## Motivation
+The motivation for this proposal is that many large-scale APIs have a response size limit. Breaking down the requests into smaller chunks makes it easier to handle this issue. Furthermore, the repeat method itself returns a Promise so that manipulation can occur at various steps of its execution. Either within callbacks or at the end of execution.
